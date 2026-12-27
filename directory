@@ -1,0 +1,115 @@
+corporate-ai-decision-intelligence/
+│
+├── README.md
+├── LICENSE
+├── CONTRIBUTING.md
+├── CODE_OF_CONDUCT.md
+├── SECURITY.md
+├── CHANGELOG.md
+├── requirements.txt
+├── pyproject.toml
+├── .gitignore
+├── .env.example
+│
+├── docs/
+│   ├── architecture/
+│   ├── installation/
+│   ├── user-guides/
+│   ├── technical-guides/
+│   ├── business-guides/
+│   └── glossary/
+│
+├── business-intelligence/
+│   ├── kpi-frameworks/
+│   ├── business-metrics/
+│   ├── performance-analysis/
+│   ├── financial-analysis/
+│   └── executive-reporting/
+│
+├── use-cases/
+│   ├── project-management/
+│   ├── finance/
+│   ├── human-resources/
+│   ├── sales/
+│   ├── marketing/
+│   ├── operations/
+│   ├── procurement/
+│   ├── customer-experience/
+│   └── strategy/
+│
+├── data/
+│   ├── raw/
+│   ├── interim/
+│   ├── processed/
+│   ├── synthetic/
+│   ├── schemas/
+│   └── data-dictionaries/
+│
+├── analytics/
+│   ├── descriptive/
+│   ├── diagnostic/
+│   ├── predictive/
+│   └── prescriptive/
+│
+├── ai-engine/
+│   ├── machine-learning/
+│   ├── generative-ai/
+│   ├── llm/
+│   ├── rag/
+│   ├── ai-agents/
+│   └── prompt-library/
+│
+├── decision-engine/
+│   ├── business-rules/
+│   ├── recommendation/
+│   ├── optimization/
+│   ├── scenario-analysis/
+│   └── decision-logs/
+│
+├── integrations/
+│   ├── databases/
+│   ├── enterprise-apis/
+│   ├── spreadsheets/
+│   └── document-processing/
+│
+├── dashboards/
+│   ├── executive/
+│   ├── finance/
+│   ├── operations/
+│   ├── project-management/
+│   └── sales/
+│
+├── reports/
+│   ├── management/
+│   ├── analytical/
+│   ├── forecasting/
+│   └── generated/
+│
+├── governance/
+│   ├── ai-risk/
+│   ├── responsible-ai/
+│   ├── data-privacy/
+│   ├── model-explainability/
+│   ├── bias-assessment/
+│   ├── human-oversight/
+│   └── audit/
+│
+├── evaluation/
+│   ├── model-evaluation/
+│   ├── llm-evaluation/
+│   ├── business-impact/
+│   └── benchmarks/
+│
+├── applications/
+│   ├── decision-workbench/
+│   └── use-case-portal/
+│
+├── tests/
+│   ├── unit/
+│   ├── integration/
+│   └── evaluation/
+│
+└── deployment/
+    ├── docker/
+    ├── github-actions/
+    └── environments/
